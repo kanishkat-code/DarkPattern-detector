@@ -1,3 +1,8 @@
+# Arham Sheth (@arhamsheth29)
+— Developed the initial backend implementation, 
+which served as the foundation for subsequent backend development and integration.
+
+
 # Welcome to your Lovable project
 
 This project was built with [Lovable](https://lovable.dev).
@@ -17,7 +22,7 @@ Prefer working locally? You need Node.js and npm — [install with nvm](https://
 ```sh
 git clone <this-repository-url>
 cd <repository-name>
-npm i
+npm id
 npm run dev
 ```
 
